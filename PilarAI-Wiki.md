@@ -1,3 +1,3 @@
-# 📖 Wiki Page Documentation
+## 📖 Wiki Page Documentation
 **Checkout the official PilarAI Wiki Documentation Page**
-- [https://obezeq.github.io/PilarAI/](https://obezeq.github.io/PilarAI/)
+- <a href="https://obezeq.github.io/PilarAI/wiki" target="_blank">https://obezeq.github.io/PilarAI/</a>
